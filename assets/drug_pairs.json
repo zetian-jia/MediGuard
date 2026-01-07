@@ -1,0 +1,4 @@
+{
+  "diabetes": ["insulin", "metformin"],
+  "hypertension": ["lisinopril", "amlodipine"]
+}

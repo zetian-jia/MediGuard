@@ -1,0 +1,4 @@
+{
+  "male": ["prostate", "testicular"],
+  "female": ["uterus", "ovary", "hysterectomy", "cesarean"]
+}

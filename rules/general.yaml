@@ -1,0 +1,7 @@
+rules:
+  - id: check_gender_consistency
+    type: consistency
+    description: "Ensure gender-specific terms match patient gender"
+  - id: check_laterality
+    type: consistency
+    description: "Ensure left/right consistency in diagnosis and procedure"

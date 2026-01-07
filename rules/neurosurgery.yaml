@@ -1,0 +1,9 @@
+rules:
+  - id: check_drainage_tubes
+    type: required_term
+    description: "Check for drainage tube removal documentation"
+    keywords: ["drain", "removal", "clamped"]
+  - id: check_consciousness
+    type: required_term
+    description: "Ensure GCS score or consciousness level is recorded"
+    keywords: ["GCS", "conscious", "coma"]

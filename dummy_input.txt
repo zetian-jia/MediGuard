@@ -1,0 +1,6 @@
+ADMISSION
+Patient admitted for surgery.
+SURGERY
+Surgery performed successfully.
+DISCHARGE
+Patient discharged in stable condition.
