@@ -66,20 +66,23 @@ MediGuard 采用混合架构，确保在**完全断网**的医院电脑上也能
 
 ```mermaid
 graph TD
-    A[输入: 病历文本 (.txt)] --> B(预处理与清洗);
-    B --> C{MediGuard 核心引擎};
+    A["输入: 病历文本 (.txt)"] --> B("预处理与清洗")
+    B --> C{"MediGuard 核心引擎"}
     
     subgraph "🔴 离线硬逻辑层 (无需联网)"
-    C --> D[正则匹配器];
-    C --> E[逻辑校验器];
-    C --> F[时间线分析];
+    C --> D["正则匹配器"]
+    C --> E["逻辑校验器"]
+    C --> F["时间线分析"]
     end
     
     subgraph "🧠 本地增强层 (可选)"
-    C --> G[本地大模型 (Local LLM)];
+    C --> G["本地大模型 (Local LLM)"]
     end
     
-    D & E & F & G --> I[输出: 质控报告];
+    D --> I["输出: 质控报告"]
+    E --> I
+    F --> I
+    G --> I
 ```
 
 * **Layer 1: 离线硬逻辑 (Rule-Based)**
